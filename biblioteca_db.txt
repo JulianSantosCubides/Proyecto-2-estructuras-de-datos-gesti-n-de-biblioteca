@@ -1,0 +1,4 @@
+2:1,2:2,2:3,
+1|Cien Años de Soledad|García Márquez|1967|Realismo Mágico|978-123|5|1763582324401
+2|1984|George Orwell|1949|Distopía|978-456|3|1763582324401
+3|Clean Code|Robert C. Martin|2008|Tecnología|978-789|2|1763582324401
